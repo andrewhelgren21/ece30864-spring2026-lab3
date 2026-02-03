@@ -6,3 +6,6 @@ The Scrum Master makes sure the team follows agreed upon scrum practices, along 
 
 Question 3:
 The first meeting is a sprint planning meeting. This meeting decides what backlog items will be completed during the sprint, and seeks to break down the stories into tasks and make sure everyone is on the same page when it comes to requirements. The next meeting is a Daily Scrum. This is a catch up meeting where each member shares what they worked on the previous day, and identifies any issues or roadblocks that need to be addressed. The final meeting is the Sprint Review. During this meeting, the team demonstrates the completed work to the stakeholders, and gathers feedback on if the requirements were met or not.
+
+Question 4:
+Epic is a large project that represents a major feature or initiative. A story is a requirement connected to an Epic that describes a feature or functionality. A bug is a defect/error connected to an Epic that needs to be addressed. A Task is something that needs to be done but for the team, not the project, usually for technical work or setup.
