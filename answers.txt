@@ -1,1 +1,2 @@
-
+Question 1:
+Some pros of Agile development is that it allows teams to respond very quickly, and it allows for frequent feedback, as the work is completed in small increments. Some cons, however, is it's harder to build deadlines with changing requirements, and teams must have perfect communication as it calls for frequent collaboration.
