@@ -3,3 +3,6 @@ Some pros of Agile development is that it allows teams to respond very quickly, 
 
 Question 2:
 The Scrum Master makes sure the team follows agreed upon scrum practices, along with facilitating the scrum process. Their job is to solve issues and make sure everything is running smoothly. The Product Owner makes sure the product backlog is current with the stakeholder needs. They are the connecting piece between the customer and the team.
+
+Question 3:
+The first meeting is a sprint planning meeting. This meeting decides what backlog items will be completed during the sprint, and seeks to break down the stories into tasks and make sure everyone is on the same page when it comes to requirements. The next meeting is a Daily Scrum. This is a catch up meeting where each member shares what they worked on the previous day, and identifies any issues or roadblocks that need to be addressed. The final meeting is the Sprint Review. During this meeting, the team demonstrates the completed work to the stakeholders, and gathers feedback on if the requirements were met or not.
