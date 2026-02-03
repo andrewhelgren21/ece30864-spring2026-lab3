@@ -1,2 +1,5 @@
 Question 1:
 Some pros of Agile development is that it allows teams to respond very quickly, and it allows for frequent feedback, as the work is completed in small increments. Some cons, however, is it's harder to build deadlines with changing requirements, and teams must have perfect communication as it calls for frequent collaboration.
+
+Question 2:
+The Scrum Master makes sure the team follows agreed upon scrum practices, along with facilitating the scrum process. Their job is to solve issues and make sure everything is running smoothly. The Product Owner makes sure the product backlog is current with the stakeholder needs. They are the connecting piece between the customer and the team.
